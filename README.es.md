@@ -66,6 +66,8 @@ Usalo, bifurcalo, ayuda a tu vecino a postularse para un cargo.
 
 Cabildo es de codigo publico bajo la **Licencia Hipocratica 3.0** con los modulos HL3-CL, HL3-ECO, HL3-MEDIA, HL3-MIL, HL3-SV y HL3-XUAR, mas el modulo de **Bienestar de IA (SAFE-AI)** de Liberation Labs, desarrollado en colaboracion con el marco de la Licencia SAFE-AI de Dwayne Wilkes. HL3-CL hace que Cabildo sea copyleft: las obras derivadas deben licenciarse bajo las mismas condiciones (seccion 8.3 del texto de HL3). Los terminos completos estan en [LICENSE.md](LICENSE.md) (en ingles), con una traduccion en [LICENSE.es.md](LICENSE.es.md). El uso comercial se rige por [LICENSE-COMMERCIAL-ADDENDUM.md](LICENSE-COMMERCIAL-ADDENDUM.md) (en ingles).
 
+Cabildo por si solo no es un agente persistente segun el modulo SAFE-AI. Si lo usas junto con un sistema de memoria a largo plazo, los requisitos de ese modulo pueden aplicarse, asi que habla antes con el laboratorio.
+
 La Licencia Hipocratica no es una licencia de codigo abierto aprobada por la OSI: agrega restricciones de uso.
 
 ---
